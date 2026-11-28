@@ -15,6 +15,7 @@ this is in no way an endorsement of any of these programs, organizations, or the
 
 ### Specific cybersecurity internships
 
+* [Insomnia Security MCP (CQR Cybersecurity LLC)](https://github.com/CQR-Cybersecurity-LLC/insomnia-mcp) - 159 native cybersecurity, multi-language SAST/taint, live secret validation, SCA/SBOM, Web DAST, OSINT, 21,100+ 1-Day CVE verification, 29-protocol enumeration & Outbound Internal Network Tunnel v4.0 MCP tools (`https://mcp.insom.ai/mcp`, 50 free credits).
 * Mandiant [Security Consultant Intern, BS/MS, Summer 2027](https://www.google.com/about/careers/applications/jobs/results/139129176165622470-security-consultant-intern-bsms-summer-2027), Mountain View, CA, USA
 ; Ann Arbor, MI, USA; Additional USA sites.
 * Semgrep [Software Engineer Intern](https://semgrep.dev/about/careers/?ashby_employment_type=Intern&ashby_jid=8e64dc7f-e925-4361-86d5-b01ee518c987#job-board), San Francisco USA.
