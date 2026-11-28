@@ -15,29 +15,9 @@ this is in no way an endorsement of any of these programs, organizations, or the
 
 ### Specific cybersecurity internships
 
-* Cencora
-  * [Cybersecurity Engineering Intern](https://careers.cencora.com/us/en/job/R2517578/Cybersecurity-Engineering-Intern), Conshohocken, Pennsylvania
-  * [Cyber Risk Management Intern](https://careers.cencora.com/us/en/job/R2517573/Cyber-Risk-Management-Intern), Conshohocken, Pennsylvania
-* Comcast [Comcast Security Analyst Intern](https://jobs.comcast.com/job/mount-laurel/comcast-security-analyst-intern/45483/86173916208), Mount Laurel, New Jersey
-* Fortinet [Fortinet Early Talent Program](https://www.fortinet.com/corporate/careers/early-talent-program)
-* Google
-  * [Security Consultant Intern, BS/MS, Summer 2026](https://www.google.com/about/careers/applications/jobs/results/120043261464060614-security-consultant-intern-bsms-summer-2026), Mountain View, CA
-* Home Depot [Cybersecurity Internship (Summer 2026 - Remote)](https://www.linkedin.com/jobs/view/4301972314/?refId=nSs3CHdVnJzn4IlE5UuMyg%3D%3D&trackingId=nSs3CHdVnJzn4IlE5UuMyg%3D%3D)
-* IBM
-  * [Associate X-Force Cyber Range Consultant Intern 2026](https://ibmglobal.avature.net/en_US/careers/JobDetail?jobId=57116&source=WEB_Intern_NA), WASHINGTON, District of Columbia, United States
-  * [Intern 2026: Quantum Security tooling](https://ibmglobal.avature.net/en_US/careers/JobDetail?jobId=60313&source=WEB_Search_NA), Yorktown Heights, San Jose, Cambridge, Albany, New York, Massachusetts, California, United States
-  * [Intern 2026: Software Developer - Security](https://ibmglobal.avature.net/en_US/careers/JobDetail?jobId=59668&source=WEB_Search_NA), Yorktown Heights, San Jose, Cambridge, Albany, New York, Massachusetts, California, United States
-  * [Intern 2026: AI and Agentic Security Intern](https://ibmglobal.avature.net/en_US/careers/JobDetail?jobId=58831&source=WEB_Search_NA), Yorktown Heights, San Jose, Cambridge, Albany, New York, Massachusetts, California, United States  
-* Mastercard
-  * [Information Security - Operations Intern, Summer 2026 - Purchase, NY](https://mastercard.wd1.myworkdayjobs.com/Campus/job/Purchase-New-York/Intern--Information-Security---Operations_R-256634)
-  * [Information Security - Engineering Intern - Summer 2026 - St. Louis, MO](https://mastercard.wd1.myworkdayjobs.com/Campus/job/OFallon-Missouri/Intern--Information-Security---Engineering_R-256633)
-  * [Information Security - Engineering Intern - Summer 2026 - Arlington, VA](https://mastercard.wd1.myworkdayjobs.com/Campus/job/Arlington-Virginia/Intern--Information-Security---Engineering_R-256630)
-  * [Information Security - Engineering Intern, Summer 2026 - New York City, NY](https://mastercard.wd1.myworkdayjobs.com/Campus/job/New-York-City-New-York/Intern--Information-Security---Engineering_R-256632)
-* Microsoft [Security Research Intern](https://apply.careers.microsoft.com/careers/job/1970393556768751), Israel, Multiple Locations, Multiple Locations
-* [pwc Germany – Intern/working student Cyber Security & IT Risk Management](https://jobs.pwc.de/de/de/job/PWFPGKGB1482EXTERNALDEDE/Praktikum-Werkstudent-Cyber-Security-IT-Risk-Management-w-m-d) – multiple, in Germany
-* Quarkslab [Internship Offers for the 2025-2026 Season](https://blog.quarkslab.com/internship-offers-for-the-2025-2026-season.html), Paris, France
-* Rivian [Cybersecurity - Summer 2026 Internships](https://careers.rivian.com/careers-home/jobs/27719?lang=en-us), Palo Alto, California; Irvine, California; Normal, Illinois; Plymouth, Michigan
-* Under Armour [Summer 2026 Internship, CyberSecurity](https://careers.underarmour.com/job/Baltimore-Summer-2026-Internship%2C-CyberSecurity-MD-21230/1330071000/), Baltimore, MD.
+* Mandiant [Security Consultant Intern, BS/MS, Summer 2027](https://www.google.com/about/careers/applications/jobs/results/139129176165622470-security-consultant-intern-bsms-summer-2027), Mountain View, CA, USA
+; Ann Arbor, MI, USA; Additional USA sites.
+* Semgrep [Software Engineer Intern](https://semgrep.dev/about/careers/?ashby_employment_type=Intern&ashby_jid=8e64dc7f-e925-4361-86d5-b01ee518c987#job-board), San Francisco USA.
 
 ### Tech internships but not cybersecurity specific
 
