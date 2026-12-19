@@ -15,6 +15,8 @@ this is in no way an endorsement of any of these programs, organizations, or the
 
 ### Specific cybersecurity internships
 
+* [CyberJobs.cc Cybersecurity Internships & New-Grad Roles](https://cyberjobs.cc/cybersecurity-internships?utm_source=awesome-cybersecurity-internships) - Paid cybersecurity internships, co-ops, and new-graduate security roles across the US, UK, EU, and Canada, refreshed every 3 hours from employer hiring boards with stated pay where posted.
+
 * Mandiant [Security Consultant Intern, BS/MS, Summer 2027](https://www.google.com/about/careers/applications/jobs/results/139129176165622470-security-consultant-intern-bsms-summer-2027), Mountain View, CA, USA
 ; Ann Arbor, MI, USA; Additional USA sites.
 * Semgrep [Software Engineer Intern](https://semgrep.dev/about/careers/?ashby_employment_type=Intern&ashby_jid=8e64dc7f-e925-4361-86d5-b01ee518c987#job-board), San Francisco USA.
