@@ -22,6 +22,7 @@ this is in no way an endorsement of any of these programs, organizations, or the
 ### Tech internships but not cybersecurity specific
 
 * [Hanzilla Jobs - Canada student internships/co-ops](https://jobs.hanzilla.co/internships/) - Daily-updated Canadian student/recent-grad jobs board with internships, co-ops, new grad, junior, and entry-level roles across tech/software plus finance, engineering, business, sciences, and more.
+* [Europe Tech Internships 2027 - security, cloud and IT](https://github.com/wiks-sq/europe-tech-internships-2027/blob/main/fields/security-infra.md) - Daily-refreshed open security, cloud and IT internships and graduate roles in Europe, with direct employer links and locations
 * IBM
   * [Associate Developer Intern 2026](https://ibmglobal.avature.net/en_US/careers/JobDetail?jobId=58077&source=WEB_Search_NA), Sandy Springs, Brookhaven, Houston, Austin, Chicago, Georgia, Illinois, Texas, United States
   * [Associate Designer Intern 2026](https://ibmglobal.avature.net/en_US/careers/JobDetail?jobId=57353&source=WEB_Search_NA), Sandy Springs, Brookhaven, Austin, Chicago, Georgia, Illinois, Texas, United States
