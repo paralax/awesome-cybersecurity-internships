@@ -15,9 +15,8 @@ this is in no way an endorsement of any of these programs, organizations, or the
 
 ### Specific cybersecurity internships
 
+* Mandiant [Security Consultant Intern, BS/MS, Summer 2027](https://www.google.com/about/careers/applications/jobs/results/139129176165622470-security-consultant-intern-bsms-summer-2027), Mountain View, CA, USA; Ann Arbor, MI, USA; Additional USA sites.
 * Salesforce [Summer 2027 Intern - Product Management, Enterprise Security](https://salesforce.wd12.myworkdayjobs.com/Futureforce_Internships/job/California---San-Francisco/Summer-2027-Intern---Product-Management--Enterprise-Security_JR353085-2), San Francisco, CA, Seattle, WA, and Bellevue, WA, USA
-* Mandiant [Security Consultant Intern, BS/MS, Summer 2027](https://www.google.com/about/careers/applications/jobs/results/139129176165622470-security-consultant-intern-bsms-summer-2027), Mountain View, CA, USA
-; Ann Arbor, MI, USA; Additional USA sites.
 * Semgrep [Software Engineer Intern](https://semgrep.dev/about/careers/?ashby_employment_type=Intern&ashby_jid=8e64dc7f-e925-4361-86d5-b01ee518c987#job-board), San Francisco USA.
 
 ### Tech internships but not cybersecurity specific
